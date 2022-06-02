@@ -1,5 +1,7 @@
 # **FINDING ROVER** #
 
+## QUÉ ES FINDING ROVER ## 
+
 Finding Rover es una aplicación para ayudar a encontrar a tu mascota.
  
 Si tienes o has tenido mascota en alguna ocasión y se ha perdido temporalmente -o de manera definitiva- sabrás lo mal que se pasa. Cuando tu peludo lleva horas o días sin aparecer, aumenta la desesperación y la angustia por saber qué le habrá ocurrido.
