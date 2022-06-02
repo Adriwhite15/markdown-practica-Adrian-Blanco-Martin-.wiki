@@ -25,6 +25,15 @@ Finding Rover incluye un sistema novedoso. La aplicación se sirve de una tecnol
 
 `![](https://applicantes.com/wp-content/uploads/2018/12/finding-rover-mascotas-perdidas-app-768x328.jpg) `
 
+La dinámica es sencilla te registras con sus datos personales y una descripción de tu mascota:
+
+1. Nombre.
+2. Raza.
+3. Edad.
+4. Tamaño.
+5. Sexo.
+6. Características especiales.
+
 #### BIBLIOGRAFÍA #### 
 
 * https://applicantes.com/finding-rover-app-mascotas-perdidas/
