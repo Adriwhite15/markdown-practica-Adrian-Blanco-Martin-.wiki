@@ -23,6 +23,8 @@ Finding Rover incluye un sistema novedoso. La aplicación se sirve de una tecnol
 
 ![](https://applicantes.com/wp-content/uploads/2018/12/finding-rover-mascotas-perdidas-app-768x328.jpg)
 
+`![](https://applicantes.com/wp-content/uploads/2018/12/finding-rover-mascotas-perdidas-app-768x328.jpg) `
+
 #### BIBLIOGRAFÍA #### 
 
 * https://applicantes.com/finding-rover-app-mascotas-perdidas/
