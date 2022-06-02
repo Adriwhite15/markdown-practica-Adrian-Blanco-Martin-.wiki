@@ -14,9 +14,14 @@ Diez millones de animales de compañía se extravían cada año. Ahora una aplic
 
 `(https://images.ecestaticos.com/M_ZyqPckrTTCOzyuLKMCFjblWDA=/0x1:469x615/391x521/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F881%2Fbfe%2Fb81%2F881bfeb81f1fefb73f0637ccdaf3d39c.jpg)
 `
+
+***
+
 ### CÓMO FUNCIONA FINDING ROVER ###
 
+Finding Rover incluye un sistema novedoso. La aplicación se sirve de una tecnología que normalmente se aplica a los seres humanos para diferentes aspectos: el reconocimiento facial. El problema es que identificar a animales no es tan sencillo como hacerlo con personas, pero la app lo resuelve tomando 130 puntos de escaneo diferentes para ser lo más certera posible. Así, tiene en cuenta el color del pelaje, la textura, la longitud del hocico o el espacio entre los ojos.
 
+![](https://applicantes.com/wp-content/uploads/2018/12/finding-rover-mascotas-perdidas-app-768x328.jpg)
 
 #### BIBLIOGRAFÍA #### 
 
