@@ -43,6 +43,9 @@ Aunque lo mejor para entender cómo funciona esta aplicación es ver este [Víde
 
 #### BIBLIOGRAFÍA #### 
 
+
+***
+
 * https://applicantes.com/finding-rover-app-mascotas-perdidas/
 * https://www.vanitatis.elconfidencial.com/estilo/2016-03-28/seis-apps-imprescindibles-para-amantes-de-las-mascotas_1172763/
 * https://animalear.com/b/cuantas-mascotas-hay-en-espana
