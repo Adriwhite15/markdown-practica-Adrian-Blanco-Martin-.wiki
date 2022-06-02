@@ -60,7 +60,7 @@ En esta tabla os mostramos el número de mascotas que hay en algunos países de 
 | PAISES | PERROS | GATOS | HURONES | AVES |
 | ------ | ------ | ----- | ----- | -----:|
 | ESPAÑA | 5.147.980  | 2.265.980   |  43.194  |  573.432 |
-| FRANCIA |  |  |   |    |
+| FRANCIA | 7.200.000 |  |   |    |
 | ALEMANIA |  |  |   |   |
 | ITALIA|  |   |   |    |
 | ESTADOS UNIDOS |   |   |   |    |
