@@ -43,11 +43,19 @@ Aunque lo mejor para entender cómo funciona esta aplicación es ver este [Víde
 * https://www.vanitatis.elconfidencial.com/estilo/2016-03-28/seis-apps-imprescindibles-para-amantes-de-las-mascotas_1172763/
 
 
-| Header | Header | Right |
-| ------ | ------ | -----: |
-| Cell | Cell | $10 |
-| Cell | Cell | $200 |
-| Header | Header | Left |
-| ------ | ------ | :----- |
-| Cell | Cell | $10 |
+##### COMENTARIOS #####
+
+Según asegura el creador de la app, John Polimeno, su software cuenta con un porcentaje de acierto del 98%. El emprendedor también afirma que Finding Rover ha ayudado ya a reunir a 15.000 mascotas con sus dueños.
+Finding Rover está disponible en Google Play y la App Store, aunque solo para usuarios residentes en EE.UU. Aunque pronto llegará a España.
+
+En esta tabla os mostramos el número de mascotas que hay en algunos países de Europa y Estados Unidos:
+
+
+| PAISES | PERROS | GATOS | HURONES | AVES |
+| ------ | ------ | ----- | ----- | -----:|
+| ESPAÑA | Cell | $10 |
+| FRANCIA | Cell | $200 |
+| ALEMANIA | Header | Left |
+| ITALIA| ------ | :----- |
+| ESTADOS UNIDOS | Cell | $10 |
 | Cell | Cell | $200 |
