@@ -58,9 +58,9 @@ En esta tabla os mostramos el número de mascotas que hay en algunos países de 
 
 | PAISES | PERROS | GATOS | HURONES | AVES |
 | ------ | ------ | ----- | ----- | -----:|
-| ESPAÑA | Cell | $10 |
-| FRANCIA | Cell | $200 |
-| ALEMANIA | Header | Left |
-| ITALIA| ------ | :----- |
-| ESTADOS UNIDOS | Cell | $10 |
-| Cell | Cell | $200 |
+| ESPAÑA |   |   |    |   |
+| FRANCIA |  |  |   |    |
+| ALEMANIA |  |  |   |   |
+| ITALIA|  |   |   |    |
+| ESTADOS UNIDOS |   |   |   |    |
+
