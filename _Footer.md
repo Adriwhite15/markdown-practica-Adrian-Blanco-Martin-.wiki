@@ -47,6 +47,7 @@ Aunque lo mejor para entender cómo funciona esta aplicación es ver este [Víde
 * https://animalear.com/b/cuantas-mascotas-hay-en-espana
 * https://es.statista.com/estadisticas/567772/poblacion-canina-en-la-union-europea-por-pais/
 * https://aristopet.com/aristopeters/eeuu-pais-mas-gatos-del-mundo/
+* https://es.bellfor.info/cuantos-perros-hay-en-alemania#:~:text=Aunque%20en%20Alemania%20hay%20unos,millones%20de%20ellos%20en%20Alemania.
 
 
 #### COMENTARIOS ####
@@ -60,9 +61,9 @@ En esta tabla os mostramos el número de mascotas que hay en algunos países de 
 | PAISES | PERROS | GATOS | HURONES | AVES |
 | ------ | ------ | ----- | ----- | -----:|
 | ESPAÑA | 5.147.980  | 2.265.980   |  43.194  |  573.432 |
-| FRANCIA | 7.200.000 |  |   |    |
-| ALEMANIA |  |  |   |   |
-| ITALIA|  |   |   |    |
+| FRANCIA | 7.200.000 | 1.500.000 |   |    |
+| ALEMANIA | 10.700.000 | 15.700.000 |   |   |
+| ITALIA|  |   |  793.000 |    |
 | ESTADOS UNIDOS |   |   |   |    |
 
 
