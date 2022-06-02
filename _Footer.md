@@ -9,8 +9,8 @@ Si tienes o has tenido mascota en alguna ocasión y se ha perdido temporalmente 
 Diez millones de animales de compañía se extravían cada año. Ahora una aplicación llamada Finding Rover ayuda a los papás y mamás de perretes y gatetes a dar con ellos. Y es que, aunque no lo parezca, hay mascotas que aún no tienen chip o a las que se lo extraen con el fin de robarlas. Eso dificulta bastante su localización.
 
 ***
-[![](https://images.ecestaticos.com/M_ZyqPckrTTCOzyuLKMCFjblWDA=/0x1:469x615/391x521/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F881%2Fbfe%2Fb81%2F881bfeb81f1fefb73f0637ccdaf3d39c.jpg)
-]
+![](https://images.ecestaticos.com/M_ZyqPckrTTCOzyuLKMCFjblWDA=/0x1:469x615/391x521/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F881%2Fbfe%2Fb81%2F881bfeb81f1fefb73f0637ccdaf3d39c.jpg)
+
 
 `(https://images.ecestaticos.com/M_ZyqPckrTTCOzyuLKMCFjblWDA=/0x1:469x615/391x521/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F881%2Fbfe%2Fb81%2F881bfeb81f1fefb73f0637ccdaf3d39c.jpg)
 `
