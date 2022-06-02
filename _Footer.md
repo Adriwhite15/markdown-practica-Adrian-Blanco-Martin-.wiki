@@ -45,7 +45,7 @@ Aunque lo mejor para entender cómo funciona esta aplicación es ver este [Víde
 * https://applicantes.com/finding-rover-app-mascotas-perdidas/
 * https://www.vanitatis.elconfidencial.com/estilo/2016-03-28/seis-apps-imprescindibles-para-amantes-de-las-mascotas_1172763/
 * https://animalear.com/b/cuantas-mascotas-hay-en-espana
-*
+* https://es.statista.com/estadisticas/567772/poblacion-canina-en-la-union-europea-por-pais/
 * https://aristopet.com/aristopeters/eeuu-pais-mas-gatos-del-mundo/
 
 
@@ -59,7 +59,7 @@ En esta tabla os mostramos el número de mascotas que hay en algunos países de 
 
 | PAISES | PERROS | GATOS | HURONES | AVES |
 | ------ | ------ | ----- | ----- | -----:|
-| ESPAÑA | 5.147.980  | 2.265.980   |  43.194   |  573.432 |
+| ESPAÑA | 5.147.980  | 2.265.980   |  43.194  |  573.432 |
 | FRANCIA |  |  |   |    |
 | ALEMANIA |  |  |   |   |
 | ITALIA|  |   |   |    |
