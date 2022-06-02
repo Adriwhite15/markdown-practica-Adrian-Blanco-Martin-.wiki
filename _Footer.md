@@ -72,13 +72,10 @@ En esta tabla os mostramos el número de mascotas que hay en algunos países de 
 | ITALIA |  7.000.000  | 7.500.00O | 23.000  | 290.000  |
 | ESTADOS UNIDOS | 83.300.00  | 86.000.000  | 530.000  | 45.000 |
 
-`
-| PAISES | PERROS | GATOS | HURONES | AVES |
+`| PAISES | PERROS | GATOS | HURONES | AVES |
 | ------ | ------ | ----- | ----- | -----:|
 | ESPAÑA | 5.147.980  | 2.265.980   |  43.194  |  573.432 |
 | FRANCIA | 7.200.000 | 1.500.000 | 32.500  |  375.201  |
 | ALEMANIA | 10.700.000 | 15.700.000 | 42.770  | 263.000   |
 | ITALIA |  7.000.000  | 7.500.00O | 23.000  | 290.000  |
-| ESTADOS UNIDOS | 83.300.00  | 86.000.000  | 530.000  | 45.000 |
-`
-
+| ESTADOS UNIDOS | 83.300.00  | 86.000.000  | 530.000  | 45.000 |`
