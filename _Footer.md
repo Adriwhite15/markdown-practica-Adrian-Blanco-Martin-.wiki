@@ -64,7 +64,7 @@ En esta tabla os mostramos el número de mascotas que hay en algunos países de 
 | FRANCIA | 7.200.000 | 1.500.000 |   |    |
 | ALEMANIA | 10.700.000 | 15.700.000 |   |   |
 | ITALIA|  |   |  793.000 |    |
-| ESTADOS UNIDOS |   |   |   |    |
+| ESTADOS UNIDOS | 83.300.00  | 86.000.000  |   |    |
 
 
 
