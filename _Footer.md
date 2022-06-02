@@ -73,7 +73,6 @@ En esta tabla os mostramos el número de mascotas que hay en algunos países de 
 | ESTADOS UNIDOS | 83.300.00  | 86.000.000  | 530.000  | 45.000 |
 
 `
-
 | PAISES | PERROS | GATOS | HURONES | AVES |
 | ------ | ------ | ----- | ----- | -----:|
 | ESPAÑA | 5.147.980  | 2.265.980   |  43.194  |  573.432 |
