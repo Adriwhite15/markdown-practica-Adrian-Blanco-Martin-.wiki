@@ -34,6 +34,9 @@ La dinámica es sencilla te registras con sus datos personales y una descripció
 5. Sexo.
 6. Características especiales.
 
+Los papás de un gato o perro que ha desaparecido pueden subir una foto suya y pinchar en el apartado de Lost. Solo deben proporcionar algunos datos adicionales y la app escaneará la imagen para ver si se corresponde con algún animal de los que han sido encontrados anteriormente y forman parte de su base de datos. Si es así, se producirá un ‘match’ y la persona podrá saber quién lo encontró y dónde está exactamente.
+Aunque lo mejor para entender cómo funciona esta aplicación es ver este video
+
 #### BIBLIOGRAFÍA #### 
 
 * https://applicantes.com/finding-rover-app-mascotas-perdidas/
