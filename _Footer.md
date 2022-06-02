@@ -17,6 +17,13 @@ Diez millones de animales de compañía se extravían cada año. Ahora una aplic
 ### CÓMO FUNCIONA FINDING ROVER ###
 
 
+
+#### BIBLIOGRAFÍA #### 
+
+* https://applicantes.com/finding-rover-app-mascotas-perdidas/
+* https://www.vanitatis.elconfidencial.com/estilo/2016-03-28/seis-apps-imprescindibles-para-amantes-de-las-mascotas_1172763/
+
+
 | Header | Header | Right |
 | ------ | ------ | -----: |
 | Cell | Cell | $10 |
