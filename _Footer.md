@@ -1,7 +1,15 @@
-# **FINDING ROVER** # 
+# **FINDING ROVER** #
+
+Finding Rover es una aplicación para ayudar a encontrar a tu mascota.
+ 
+Si tienes o has tenido mascota en alguna ocasión y se ha perdido temporalmente -o de manera definitiva- sabrás lo mal que se pasa. Cuando tu peludo lleva horas o días sin aparecer, aumenta la desesperación y la angustia por saber qué le habrá ocurrido.
 
 ***
-![](https://images.ecestaticos.com/M_ZyqPckrTTCOzyuLKMCFjblWDA=/0x1:469x615/391x521/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F881%2Fbfe%2Fb81%2F881bfeb81f1fefb73f0637ccdaf3d39c.jpg)
+[![](https://images.ecestaticos.com/M_ZyqPckrTTCOzyuLKMCFjblWDA=/0x1:469x615/391x521/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F881%2Fbfe%2Fb81%2F881bfeb81f1fefb73f0637ccdaf3d39c.jpg)
+]
+
+`(https://images.ecestaticos.com/M_ZyqPckrTTCOzyuLKMCFjblWDA=/0x1:469x615/391x521/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F881%2Fbfe%2Fb81%2F881bfeb81f1fefb73f0637ccdaf3d39c.jpg)
+`
 
 
 
